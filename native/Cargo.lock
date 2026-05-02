@@ -127,7 +127,7 @@ dependencies = [
 [[package]]
 name = "bdk-ffi"
 version = "2.3.0-alpha.0"
-source = "git+https://github.com/bitcoindevkit/bdk-ffi.git?tag=v2.3.1#ecfc0b9ca68d01d503db78488381a066696a9be6"
+source = "git+https://github.com/i5hi/bdk-ffi.git?rev=808b097e44571e118b1af5c0fbd854be7e7ce21e#808b097e44571e118b1af5c0fbd854be7e7ce21e"
 dependencies = [
  "bdk_electrum",
  "bdk_esplora",
